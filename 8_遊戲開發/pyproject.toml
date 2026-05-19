@@ -1,0 +1,26 @@
+[project]
+name = "offline-voice-ime"
+version = "0.1.0"
+description = "Offline Windows hotkey voice input tool with local STT, local LLM polishing, and vocabulary learning."
+requires-python = ">=3.11"
+dependencies = [
+  "faster-whisper>=1.1.0",
+  "numpy>=1.26.0",
+  "Pillow>=10.0.0",
+  "pynput>=1.7.6",
+  "pyperclip>=1.8.2",
+  "pystray>=0.19.5",
+  "sounddevice>=0.4.6",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+offline-voice-ime = "offline_voice_ime.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,4 @@
+[submodule "1_自媒體經營"]
+	path = 1_自媒體經營
+	url = https://github.com/cross0715/life-choice-map.git
+	branch = main

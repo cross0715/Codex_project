@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>我的第一間</title>
+    <link rel="stylesheet" href="content.css">
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">我的第一間</p>
+          <h1>把今天的選擇，慢慢蓋成家。</h1>
+        </div>
+        <label class="switch" title="啟用或暫停購物頁提醒">
+          <input id="enabledToggle" type="checkbox">
+          <span></span>
+        </label>
+      </header>
+
+      <section class="house-card" aria-label="頭期款進度">
+        <div id="houseStage" class="house-stage"></div>
+        <div class="metric-grid">
+          <div>
+            <span>已靠近</span>
+            <strong id="progressPercent">0%</strong>
+          </div>
+          <div>
+            <span>本月記下</span>
+            <strong id="monthSaved">NT$0</strong>
+          </div>
+          <div>
+            <span>累積</span>
+            <strong id="totalSaved">NT$0</strong>
+          </div>
+        </div>
+        <p id="coachLine" class="coach-line"></p>
+      </section>
+
+      <section class="settings-panel" aria-label="買房目標設定">
+        <div class="field-row">
+          <label for="templateSelect">城市與房型</label>
+          <select id="templateSelect"></select>
+        </div>
+        <div class="field-row">
+          <label for="targetInput">頭期款目標</label>
+          <input id="targetInput" min="1" step="10000" type="number">
+        </div>
+        <div class="source-note" id="sourceNote"></div>
+        <div class="button-row">
+          <button id="saveGoalButton" class="primary-button" type="button">更新目標</button>
+          <button id="resetButton" class="ghost-button" type="button">清空進度</button>
+        </div>
+      </section>
+
+      <footer class="footer-note">
+        <a href="privacy.html" target="_blank" rel="noreferrer">隱私與資料來源</a>
+      </footer>
+    </main>
+
+    <script src="data/housing-templates.js"></script>
+    <script src="src/common.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

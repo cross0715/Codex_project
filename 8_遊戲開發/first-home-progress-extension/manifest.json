@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "我的第一間",
+  "version": "0.1.0",
+  "description": "把日常消費換算成頭期款進度，陪首購小資族離第一間家近一點。",
+  "action": {
+    "default_title": "我的第一間",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.momoshop.com.tw/*",
+        "https://24h.pchome.com.tw/*",
+        "https://ecvip.pchome.com.tw/*",
+        "https://shopping.pchome.com.tw/*",
+        "https://shopee.tw/*",
+        "https://tw.buy.yahoo.com/*",
+        "https://shopping.yahoo.com.tw/*",
+        "https://www.books.com.tw/*"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "js": [
+        "data/housing-templates.js",
+        "src/common.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "popup.html"
+}

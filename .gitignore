@@ -1,0 +1,35 @@
+﻿# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / web builds
+node_modules/
+dist/
+build/
+.next/
+
+# Local secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*.token
+2_AI工具使用/downloads/omniget_0.6.1_x64-setup.exe

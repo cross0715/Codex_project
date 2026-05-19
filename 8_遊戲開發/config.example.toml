@@ -1,0 +1,37 @@
+[app]
+hotkey = "<ctrl>+<alt>+<space>"
+language_style = "traditional_zh_tw"
+paste_restore_delay_seconds = 0.35
+
+[audio]
+sample_rate = 16000
+channels = 1
+temp_dir = ".voice_tmp"
+
+[stt]
+engine = "faster_whisper"
+model_size = "small"
+device = "cuda"
+compute_type = "float16"
+language = "zh"
+whisper_cpp_binary = "whisper-cli.exe"
+whisper_cpp_model = "models/ggml-small.bin"
+
+[llm]
+backend = "ollama"
+timeout_seconds = 45
+warmup_on_start = false
+max_vocab_terms = 40
+
+[llm.ollama]
+base_url = "http://127.0.0.1:11434"
+model = "qwen2.5:7b"
+
+[llm.lmstudio]
+base_url = "http://127.0.0.1:1234/v1"
+model = "local-model"
+
+[vocabulary]
+database_path = "data/vocabulary.sqlite3"
+min_term_length = 2
+max_terms_per_output = 30
